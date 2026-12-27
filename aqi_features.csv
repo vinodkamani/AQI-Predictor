@@ -2170,3 +2170,4 @@ timestamp,city,aqi,aqi_category,pm25,pm10,o3,no2,so2,co,temperature,humidity,win
 2026-12-27 06:49:33,karachi,161,Unhealthy,161,,,,,,31.0,3.0,5.1,6,6,12,1
 2026-12-27 14:11:59,karachi,161,Unhealthy,161,,,,,,31.0,3.0,5.1,14,6,12,1
 2026-12-27 19:24:39,karachi,161,Unhealthy,161,,,,,,31.0,3.0,5.1,19,6,12,1
+2026-12-27 23:28:01,karachi,161,Unhealthy,161,,,,,,31.0,3.0,5.1,23,6,12,1
